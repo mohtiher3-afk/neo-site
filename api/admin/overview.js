@@ -9,11 +9,11 @@ export async function GET(req) {
     query(`SELECT ${TRACK_COLUMNS} FROM tracks ORDER BY created_at DESC`),
     query('SELECT COUNT(*) AS n FROM visitors'),
     query('SELECT used_bytes FROM quota WHERE id = 1'),
-    listBlob('audio:').then(blobs => new Set(blobs.map(b => b.key))),
+    listBlob('audio:').then(blobs => new Set(blobs.map(b => b.pathname || b.key || ''))),
   ]);
 
   return json({
-    tracks: tracks.rows.map(row => ({ ...adminTrack(row), audioMissing: ![...audioKeys].some(k => k.startsWith(`audio:${row.id}`)) && !row.audio_url })),
+    tracks: tracks.rows.map(row => ({ ...adminTrack(row), audioMissing: ![...audioKeys].some(k => k && k.startsWith(`audio:${row.id}`)) && !row.audio_url })),
     stats: {
       visitors: Number(visitors.rows[0]?.n) || 0,
       usedBytes: Number(quota.rows[0]?.used_bytes) || 0,
