@@ -773,9 +773,10 @@
           if (!response.ok) throw new Error(`Archive request failed (${response.status}).`);
           const data = await response.json();
           tracks = Array.isArray(data.tracks) ? data.tracks : [];
+          if (!tracks.length) tracks = [{ id:'no-name-yet', title:'No Name Yet', artist:'NEO', audioUrl:'/assets/no-name-yet.mp3', coverUrl:'/assets/no-name-yet-cover.webp', duration:159 }];
           playlistStatus.textContent = tracks.length
             ? `${tracks.length} RELEASE${tracks.length === 1 ? '' : 'S'} AVAILABLE`
-            : 'THE FIRST RELEASE IS ON ITS WAY';
+            : '1 RELEASE AVAILABLE';
           playlistStatus.removeAttribute('title');
           renderTracks();
           controls.forEach(control => control.disabled = !tracks.length);

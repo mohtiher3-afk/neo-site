@@ -1,8 +1,7 @@
 import { json, fail, query, checkConfig, randomUUID } from '../lib/vercel/shared.js';
 
 // GET /api/visitors -> counts each browser once (anonymous random cookie id) and returns the total.
-export default async function handler(req) {
-  if (req.method !== 'GET') return fail('Method not allowed.', 405);
+export async function GET(req) {
   const missing = checkConfig();
   if (missing) return missing;
 
