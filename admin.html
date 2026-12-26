@@ -171,6 +171,7 @@
         </form>
       </section>
 
+      <section class="card"><h2>TikTok</h2><p>اربط حساب TikTok رسميًا لتظهر فيديوهاتك تلقائيًا في الموقع.</p><div class="row-end"><button class="btn primary" id="tiktok-connect" type="button">ربط TikTok</button></div><div class="feedback" id="tiktok-feedback"></div></section>
       <div class="tracks-head">
         <h2>الأغاني</h2>
         <button class="btn small" id="refresh">تحديث</button>
@@ -471,6 +472,16 @@
       load().then(() => showDashboard(true)).catch(err => { if (key) { showDashboard(false); setFeedback($('login-feedback'), err.message, 'bad'); } });
     }
   })();
-  </script>
+  
+    document.getElementById('tiktok-connect')?.addEventListener('click', async () => {
+      const fb = document.getElementById('tiktok-feedback');
+      try { const r = await api('/api/tiktok/connect'); const d = await r.json().catch(()=>({}));
+        if (d.url) { fb.textContent='جارٍ التحويل إلى TikTok...'; location.href = d.url; }
+        else fb.textContent = d.error || 'تعذر بدء الربط';
+      } catch(e){ fb.textContent = String(e.message||e); }
+    });
+    if (new URLSearchParams(location.search).get('tiktok')==='connected') alert('تم ربط TikTok بنجاح');
+    if (new URLSearchParams(location.search).get('tiktok')==='error') alert('فشل ربط TikTok، حاول مجددًا');
+</script>
 </body>
 </html>

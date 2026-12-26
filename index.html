@@ -480,7 +480,7 @@
         </div>
         <p class="section-note">A collection of sounds, frames and moments. Step into the NEO world.</p>
       </div>
-      <div class="works-grid">
+      <div class="works-grid" id="works-grid">
         <a class="work-card" href="https://www.tiktok.com/@neoneo4197" target="_blank" rel="noopener noreferrer" aria-label="Discover Different Gravity on TikTok">
           <img src="/assets/work-001.webp" alt="Different Gravity — night scene artwork" loading="lazy"><span class="work-index">NEO / 001</span><span class="work-open">↗</span><div class="work-info"><p class="work-type">Visual / 001</p><h3 class="work-title">Different<br>Gravity</h3></div>
         </a>
@@ -894,6 +894,16 @@
         }
       });
 
+
+      // TikTok live feed (official Display API via /api/tiktok/feed)
+      (async () => {
+        try {
+          const r = await fetch('/api/tiktok/feed'); const d = await r.json();
+          if (!d.connected || !d.videos?.length) return;
+          const grid = document.getElementById('works-grid'); if (!grid) return;
+          grid.innerHTML = d.videos.slice(0,6).map((v,i)=>`<a class="work-card" href="${escapeHTML(v.url||'https://www.tiktok.com/@neoneo4197')}" target="_blank" rel="noopener noreferrer" aria-label="Watch on TikTok">${v.cover?`<img src="${escapeHTML(v.cover)}" alt="" loading="lazy">`:''}<span class="work-index">TIKTOK / ${String(i+1).padStart(3,'0')}</span><span class="work-open">↗</span><div class="work-info"><p class="work-type">${Number(v.views||0).toLocaleString()} views</p><h3 class="work-title">${escapeHTML(String(v.title).slice(0,60))}</h3></div></a>`).join('');
+        } catch {}
+      })();
       const workDialog = document.getElementById('work-dialog');
       if (workDialog) {
         const workImg = document.getElementById('work-dialog-img');
