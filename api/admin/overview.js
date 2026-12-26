@@ -13,7 +13,7 @@ export async function GET(req) {
   ]);
 
   return json({
-    tracks: tracks.rows.map(row => ({ ...adminTrack(row), audioMissing: !audioKeys.has(`audio:${row.id}`) })),
+    tracks: tracks.rows.map(row => ({ ...adminTrack(row), audioMissing: ![...audioKeys].some(k => k.startsWith(`audio:${row.id}`)) && !row.audio_url })),
     stats: {
       visitors: Number(visitors.rows[0]?.n) || 0,
       usedBytes: Number(quota.rows[0]?.used_bytes) || 0,
