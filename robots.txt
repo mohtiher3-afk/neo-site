@@ -3,4 +3,4 @@ Allow: /
 Disallow: /admin.html
 Disallow: /api/
 
-Sitemap: https://neo-music-official.pages.dev/sitemap.xml
+Sitemap: https://neo-site-flax.vercel.app/sitemap.xml

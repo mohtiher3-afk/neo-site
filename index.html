@@ -8,23 +8,23 @@
   <meta property="og:title" content="NEO — New Music Loading">
   <meta property="og:description" content="Sound. Image. Feeling. Discover the NEO visual archive.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://neo-music-official.pages.dev/">
-  <meta property="og:image" content="https://neo-music-official.pages.dev/assets/work-001.webp">
+  <meta property="og:url" content="https://neo-site-flax.vercel.app/">
+  <meta property="og:image" content="https://neo-site-flax.vercel.app/assets/work-001.webp">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="NEO — New Music Loading">
   <meta name="twitter:description" content="Sound. Image. Feeling. Discover the NEO visual archive.">
-  <meta name="twitter:image" content="https://neo-music-official.pages.dev/assets/work-001.webp">
+  <meta name="twitter:image" content="https://neo-site-flax.vercel.app/assets/work-001.webp">
   <link rel="icon" type="image/png" href="/assets/neo-logo.png">
   <link rel="apple-touch-icon" href="/assets/neo-logo.png">
-  <link rel="canonical" href="https://neo-music-official.pages.dev/">
+  <link rel="canonical" href="https://neo-site-flax.vercel.app/">
   <title>NEO — New Music Loading</title>
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "MusicGroup",
       "name": "NEO",
-      "url": "https://neo-music-official.pages.dev/",
-      "image": "https://neo-music-official.pages.dev/assets/work-001.webp",
+      "url": "https://neo-site-flax.vercel.app/",
+      "image": "https://neo-site-flax.vercel.app/assets/work-001.webp",
       "description": "Independent music and visual worlds. Sound · Image · Feeling.",
       "sameAs": [
         "https://www.tiktok.com/@neoneo4197"
@@ -105,6 +105,7 @@
     .logo-glint { position:absolute; z-index:2; top:10%; bottom:10%; left:-22%; width:12%; opacity:0; pointer-events:none; background:linear-gradient(90deg,transparent,rgba(255,255,255,.52),transparent); filter:blur(7px); transform:skewX(-18deg); animation:glintSweep 1.4s 1.72s ease-out forwards; }
     .hero-caption { margin-top:clamp(18px,3vh,36px); opacity:0; transform:translateY(18px); animation:riseIn 1s 1.1s var(--ease) forwards; }
     .hero-caption h1 { margin:0; color:rgba(255,255,255,.92); font-size:clamp(17px,2vw,25px); font-weight:500; letter-spacing:.34em; text-transform:uppercase; padding-left:.34em; }
+    .album-status { margin-top:14px !important; font:10px var(--mono); letter-spacing:.18em; text-transform:uppercase; color:rgba(255,255,255,.55); }
     .hero-caption p { margin:12px 0 0; color:var(--muted); font:10px var(--mono); letter-spacing:.2em; text-transform:uppercase; }
     .hero-actions { margin-top:clamp(20px,3vh,32px); display:flex; align-items:center; justify-content:center; gap:12px; opacity:0; transform:translateY(16px); animation:riseIn .9s 1.3s var(--ease) forwards; }
     .button { min-height:48px; padding:0 22px; border-radius:99px; display:inline-flex; align-items:center; justify-content:center; gap:14px; font:10px var(--mono); letter-spacing:.12em; text-transform:uppercase; transition:transform .3s var(--ease),background .3s ease,border-color .3s ease,color .3s ease,box-shadow .3s ease; }
@@ -392,6 +393,7 @@
         <div class="hero-caption">
           <h1 id="hero-title">New music loading...</h1>
           <p>Sound &nbsp;·&nbsp; Image &nbsp;·&nbsp; Feeling</p>
+          <p class="album-status">NO NAME YET — the debut album is in progress · Track 01 complete</p>
         </div>
         <div class="hero-actions">
           <a class="button button-primary" href="#works">Explore the works <span class="button-arrow">↘</span></a>
@@ -544,7 +546,7 @@
           <input id="upload-cover" name="cover" type="file" accept="image/png,image/jpeg,image/webp">
           <small>PNG, JPG or WEBP · up to 5 MB. A square cover works best.</small>
         </label>
-        <p class="dialog-note">Publishing adds the audio and artwork to the NEO archive for every visitor. Cloudflare D1, a KV namespace and the private publishing key must be connected first.</p>
+        <p class="dialog-note">Publishing adds the audio and artwork to the NEO archive for every visitor. Vercel Postgres, Vercel Blob and the private publishing key must be connected first.</p>
         <div class="dialog-actions"><button id="cancel-track-upload" type="button">Cancel</button><button class="publish-track" id="publish-track" type="submit">Publish track ↗</button></div>
         <p class="upload-feedback" id="upload-feedback" aria-live="polite"></p>
       </form>
@@ -999,7 +1001,7 @@
           uploadFeedback.textContent = 'Published. Your track is now available to every visitor.';
           window.setTimeout(closeTrackDialog, 850);
         } catch (error) {
-          uploadFeedback.textContent = error.message || 'The track could not be published. Check the Cloudflare setup.';
+          uploadFeedback.textContent = error.message || 'The track could not be published. Check the Vercel setup.';
         } finally {
           publishButton.disabled = false;
           publishButton.textContent = 'Publish track ↗';
@@ -1015,7 +1017,7 @@
         .then(data => {
           if (Number.isFinite(Number(data.visitors))) visitorNode.textContent = Number(data.visitors).toLocaleString();
         })
-        .catch(() => { visitorNode.textContent = '—'; visitorNode.title = 'Visitor counter appears after the Cloudflare D1 database is connected.'; });
+        .catch(() => { visitorNode.textContent = '—'; visitorNode.title = 'Visitor counter appears after the database is connected.'; });
     })();
   </script>
 </body>
