@@ -34,6 +34,9 @@ export async function PATCH(req, { params }) {
 
 // PUT /api/tracks/:id (admin) -> multipart { audio?, cover?, removeCover? } replaces the media files
 export async function PUT(req, { params }) {
+ try { return await putInner(req, { params }); } catch (e) { console.error('PUT track failed', e); return fail(`Upload failed: ${e.message}`, 500); }
+}
+async function putInner(req, { params }) {
   const denied = await requireAdmin(req);
   if (denied) return denied;
   const { rows } = await load(params.id);
