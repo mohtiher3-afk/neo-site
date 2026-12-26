@@ -4,6 +4,7 @@ import {
   putBlob, getBlob, delBlob,
 } from '../../lib/vercel/shared.js';
 
+const idFrom = (req, params) => params?.id || decodeURIComponent(new URL(req.url).pathname.split('/').filter(Boolean).pop());
 const load = (id) => query(`SELECT ${TRACK_COLUMNS} FROM tracks WHERE id = $1`, [id]);
 const notFound = () => fail('Track not found.', 404);
 
@@ -11,7 +12,7 @@ const notFound = () => fail('Track not found.', 404);
 export async function PATCH(req, { params }) {
   const denied = await requireAdmin(req);
   if (denied) return denied;
-  const { rows } = await load(params.id);
+  const { rows } = await load(idFrom(req, params));
   if (!rows[0]) return notFound();
   const track = rows[0];
 
@@ -39,7 +40,7 @@ export async function PUT(req, { params }) {
 async function putInner(req, { params }) {
   const denied = await requireAdmin(req);
   if (denied) return denied;
-  const { rows } = await load(params.id);
+  const { rows } = await load(idFrom(req, params));
   if (!rows[0]) return notFound();
   const track = rows[0];
 
@@ -102,7 +103,7 @@ async function putInner(req, { params }) {
 export async function DELETE(req, { params }) {
   const denied = await requireAdmin(req);
   if (denied) return denied;
-  const { rows } = await load(params.id);
+  const { rows } = await load(idFrom(req, params));
   if (!rows[0]) return notFound();
   const track = rows[0];
 
