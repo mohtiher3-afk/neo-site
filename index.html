@@ -773,7 +773,7 @@
           if (!response.ok) throw new Error(`Archive request failed (${response.status}).`);
           const data = await response.json();
           tracks = Array.isArray(data.tracks) ? data.tracks : [];
-          if (!tracks.length) tracks = [{ id:'no-name-yet', title:'No Name Yet', artist:'NEO', audioUrl:'/assets/no-name-yet.mp3', coverUrl:'/assets/no-name-yet-cover.webp', duration:159 }];
+          if (!tracks.length) tracks = [{ id:'no-name-yet', title:'No Name Yet', artist:'NEO', audioUrl:'https://9wojkf67larksyra.public.blob.vercel-storage.com/audio%3A71a18be4-adcc-430e-a426-62b68779719d-NXfEucfA1d6kLK6O2HE3pVcHTniVzw', coverUrl:'/assets/no-name-yet-cover.webp', duration:159 }];
           playlistStatus.textContent = tracks.length
             ? `${tracks.length} RELEASE${tracks.length === 1 ? '' : 'S'} AVAILABLE`
             : '1 RELEASE AVAILABLE';
