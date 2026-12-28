@@ -362,6 +362,27 @@
       .reveal,.work-card { opacity:1 !important; transform:none !important; }
       #starfield { display:none; }
     }
+
+    /* === Animation pack (2026-12-28) === */
+    #scroll-progress{position:fixed;top:0;left:0;height:2px;width:0;z-index:60;background:linear-gradient(90deg,transparent,#fff);box-shadow:0 0 12px rgba(255,255,255,.65);pointer-events:none}
+    .reveal{filter:blur(6px);transition:opacity .9s var(--ease),transform .9s var(--ease),filter .9s var(--ease)}
+    .reveal.is-visible{filter:blur(0)}
+    .work-card img{transition:transform 1.15s var(--ease),filter .7s ease}
+    .button:active,.player-control:active,.track-row:active{transform:scale(.96)}
+    .track-row{animation:trackIn .55s var(--ease) both}
+    @keyframes trackIn{from{opacity:0;transform:translateX(-14px)}to{opacity:1;transform:none}}
+    .eq-bars{position:absolute;z-index:3;left:14px;bottom:14px;display:flex;align-items:flex-end;gap:3px;height:22px;opacity:0;transition:opacity .4s ease;pointer-events:none}
+    .player-console.is-playing .eq-bars{opacity:1}
+    .eq-bars i{width:3px;background:#fff;border-radius:2px;box-shadow:0 0 8px rgba(255,255,255,.7);height:30%}
+    .player-console.is-playing .eq-bars i{animation:eqBounce .7s ease-in-out infinite alternate}
+    .eq-bars i:nth-child(2){animation-delay:.12s}.eq-bars i:nth-child(3){animation-delay:.24s}.eq-bars i:nth-child(4){animation-delay:.06s}.eq-bars i:nth-child(5){animation-delay:.3s}
+    @keyframes eqBounce{from{height:18%}to{height:100%}}
+    .player-live i{animation:livePulse 1.8s ease-in-out infinite}
+    @keyframes livePulse{0%,100%{opacity:.45;transform:scale(.8)}50%{opacity:1;transform:scale(1.25)}}
+    .hero-content{transition:transform .35s ease-out;will-change:transform}
+    .section-title,.music-title,.follow h2{background:linear-gradient(100deg,#fff 40%,rgba(255,255,255,.45) 50%,#fff 60%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:titleShine 7s ease-in-out infinite}
+    @keyframes titleShine{0%,100%{background-position:110% 0}50%{background-position:-10% 0}}
+    @media (prefers-reduced-motion: reduce){.eq-bars,.player-live i,.section-title,.music-title,.follow h2{animation:none!important}.reveal{filter:none}}
   </style>
 </head>
 <body>
@@ -1030,6 +1051,19 @@
         })
         .catch(() => { visitorNode.textContent = '—'; visitorNode.title = 'Visitor counter appears after the database is connected.'; });
     })();
+  </script>
+
+  <script>
+  (()=>{const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const bar=document.createElement('div');bar.id='scroll-progress';document.body.appendChild(bar);
+  addEventListener('scroll',()=>{const h=document.documentElement;bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';},{passive:true});
+  const art=document.getElementById('player-art');
+  if(art){const eq=document.createElement('div');eq.className='eq-bars';eq.setAttribute('aria-hidden','true');eq.innerHTML='<i></i><i></i><i></i><i></i><i></i>';art.appendChild(eq);}
+  if(!rm&&matchMedia('(hover:hover) and (pointer:fine)').matches){
+    const hero=document.querySelector('.hero'),content=document.querySelector('.hero-content');
+    hero&&hero.addEventListener('pointermove',e=>{const x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;content.style.transform=`translate3d(${x*14}px,${y*10}px,0)`;});
+    hero&&hero.addEventListener('pointerleave',()=>content.style.transform='');
+  }})();
   </script>
 </body>
 </html>
