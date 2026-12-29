@@ -822,6 +822,11 @@
           tracks = Array.isArray(data.tracks) ? data.tracks : [];
           // Album order, not upload order: track 01 first.
           const albumOrder = ['no name yet', 'first take', 'bedroom lights'];
+          const knownDurations = { 'no name yet': 159, 'first take': 137 };
+          tracks.forEach(track => {
+            const known = knownDurations[String(track.title || '').toLowerCase()];
+            if (known && !(Number(track.duration) > 0)) track.duration = known;
+          });
           tracks.sort((a, b) => {
             const rank = t => { const i = albumOrder.indexOf(String(t.title || '').toLowerCase()); return i === -1 ? albumOrder.length : i; };
             return rank(a) - rank(b);
