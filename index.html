@@ -4,15 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#050505">
-  <meta name="description" content="NEO — independent music and visual worlds. New music loading...">
+  <meta name="description" content="NEO — late-night R&B and trap soul. NO NAME YET, the eight-song debut album in progress. Listen to No Name Yet and First Take.">
   <meta property="og:title" content="NEO — New Music Loading">
-  <meta property="og:description" content="Sound. Image. Feeling. Discover the NEO visual archive.">
+  <meta property="og:description" content="I got no name yet, but I got a sound. Two tracks from the debut album NO NAME YET.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://neo-site-flax.vercel.app/">
   <meta property="og:image" content="https://neo-site-flax.vercel.app/assets/work-001.webp">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="NEO — New Music Loading">
-  <meta name="twitter:description" content="Sound. Image. Feeling. Discover the NEO visual archive.">
+  <meta name="twitter:description" content="I got no name yet, but I got a sound. Two tracks from the debut album NO NAME YET.">
   <meta name="twitter:image" content="https://neo-site-flax.vercel.app/assets/work-001.webp">
   <link rel="icon" type="image/png" href="/assets/neo-logo.png">
   <link rel="apple-touch-icon" href="/assets/neo-logo.png">
@@ -25,7 +25,7 @@
       "name": "NEO",
       "url": "https://neo-site-flax.vercel.app/",
       "image": "https://neo-site-flax.vercel.app/assets/work-001.webp",
-      "description": "Independent music and visual worlds. Sound · Image · Feeling.",
+      "description": "Late-night R&B and trap soul. NO NAME YET — the eight-song debut album in progress.",
       "sameAs": [
         "https://www.tiktok.com/@neoneo4197"
       ]
@@ -39,7 +39,7 @@
       color-scheme: dark;
       --bg: #050505;
       --fg: #f4f4f1;
-      --muted: #909094;
+      --muted: #a8a8ad;
       --line: rgba(255,255,255,.13);
       --ease: cubic-bezier(.22,1,.36,1);
       --mono: "DM Mono", ui-monospace, SFMono-Regular, monospace;
@@ -74,20 +74,20 @@
     .header-brand { width:96px; height:42px; overflow:hidden; display:flex; align-items:center; flex:none; }
     .header-brand img { display:block; width:96px; max-width:100%; height:auto; margin-left:0; filter:drop-shadow(0 0 8px rgba(255,255,255,.18)); }
     .header-nav { display:flex; align-items:center; gap:clamp(20px,3.8vw,54px); font:10px var(--mono); letter-spacing:.16em; text-transform:uppercase; color:rgba(255,255,255,.68); }
-    .header-nav a { position:relative; transition:color .25s ease; }
+    .header-nav a { position:relative; transition:color .25s ease; padding:10px 2px; }
     .header-nav a::after { content:""; position:absolute; left:0; right:100%; bottom:-7px; height:1px; background:#fff; transition:right .35s var(--ease); }
     .header-nav a:hover { color:#fff; }
     .header-nav a:hover::after { right:0; }
-    .header-nav .nav-follow { color:#fff; border:1px solid rgba(255,255,255,.30); border-radius:99px; padding:11px 16px; }
+    .header-nav .nav-follow { color:#fff; border:1px solid rgba(255,255,255,.30); border-radius:10px; padding:11px 16px; }
     .header-nav .nav-follow::after { display:none; }
     .header-nav .nav-follow:hover { background:#fff; color:#050505; }
 
-    .hero { min-height:100svh; position:relative; display:grid; place-items:center; padding:clamp(92px,11vh,130px) 24px clamp(54px,7vh,72px); isolation:isolate; overflow:hidden; }
+    .hero { min-height:100svh; position:relative; display:grid; place-items:center; padding:clamp(84px,9vh,108px) 24px clamp(44px,6vh,60px); isolation:isolate; overflow:hidden; }
     #starfield { position:absolute; inset:0; width:100%; height:100%; z-index:-2; opacity:.78; }
     .hero-atmosphere { position:absolute; z-index:-3; inset:-20%; pointer-events:none; background:radial-gradient(ellipse at 50% 48%,rgba(190,195,205,.12),transparent 27%),radial-gradient(ellipse at 18% 68%,rgba(255,255,255,.045),transparent 25%),radial-gradient(ellipse at 83% 20%,rgba(255,255,255,.05),transparent 22%); animation:atmosphereDrift 14s ease-in-out infinite alternate; }
     .hero-grid { position:absolute; inset:0; z-index:-1; pointer-events:none; opacity:.22; background-image:linear-gradient(rgba(255,255,255,.032) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.032) 1px,transparent 1px); background-size:96px 96px; mask-image:linear-gradient(to bottom,transparent 2%,#000 40%,transparent 94%); }
     .hero-content { width:min(100%,1260px); display:flex; flex-direction:column; align-items:center; text-align:center; position:relative; }
-    .eyebrow { display:flex; align-items:center; gap:12px; margin:0 0 clamp(18px,3.5vh,42px); color:rgba(255,255,255,.53); font:10px var(--mono); text-transform:uppercase; letter-spacing:.22em; opacity:0; transform:translateY(12px); animation:riseIn .9s .15s var(--ease) forwards; }
+    .eyebrow { display:flex; align-items:center; gap:12px; margin:0 0 clamp(14px,2.5vh,28px); color:rgba(255,255,255,.53); font:10px var(--mono); text-transform:uppercase; letter-spacing:.22em; opacity:0; transform:translateY(12px); animation:riseIn .9s .15s var(--ease) forwards; }
     .eyebrow::before,.eyebrow::after { content:""; width:34px; height:1px; background:linear-gradient(90deg,transparent,rgba(255,255,255,.55)); }
     .eyebrow::after { transform:scaleX(-1); }
     .logo-stage { width:min(92vw,960px,118vh); position:relative; display:grid; place-items:center; margin-inline:auto; isolation:isolate; }
@@ -97,18 +97,18 @@
     .orbit::before { top:12%; left:16%; }
     .orbit::after { bottom:11%; right:13%; width:3px; height:3px; }
     .orbit.orbit-two { width:92%; aspect-ratio:2.7; transform:rotate(7deg); border-color:rgba(255,255,255,.045); animation:orbitTurnReverse 42s linear infinite; }
-    .logo-window { width:100%; max-width:720px; position:relative; overflow:hidden; clip-path:inset(0 100% 0 0); animation:logoReveal 1.2s .2s var(--ease) forwards; filter:drop-shadow(0 0 18px rgba(255,255,255,.06)); }
+    .logo-window { width:100%; max-width:min(600px,86vh); position:relative; overflow:hidden; clip-path:inset(0 100% 0 0); animation:logoReveal 1.2s .2s var(--ease) forwards; filter:drop-shadow(0 0 18px rgba(255,255,255,.06)); }
     .logo-window img { display:block; width:100%; height:auto; max-width:100%; animation:logoBreath 6s 2.2s ease-in-out infinite; }
     .logo-video { position:absolute; inset:0; width:100%; height:100%; object-fit:contain; mix-blend-mode:screen; animation:logoBreath 6s 2.2s ease-in-out infinite; }
     .logo-window.is-live .logo-static { visibility:hidden; }
     @media (prefers-reduced-motion: reduce) { .logo-video { display:none; } }
     .logo-glint { position:absolute; z-index:2; top:10%; bottom:10%; left:-22%; width:12%; opacity:0; pointer-events:none; background:linear-gradient(90deg,transparent,rgba(255,255,255,.52),transparent); filter:blur(7px); transform:skewX(-18deg); animation:glintSweep 1.4s 1.72s ease-out forwards; }
-    .hero-caption { margin-top:clamp(18px,3vh,36px); opacity:0; transform:translateY(18px); animation:riseIn 1s 1.1s var(--ease) forwards; }
-    .hero-caption h1 { margin:0; color:rgba(255,255,255,.92); font-size:clamp(17px,2vw,25px); font-weight:500; letter-spacing:.34em; text-transform:uppercase; padding-left:.34em; }
+    .hero-caption { margin-top:clamp(14px,2.5vh,26px); opacity:0; transform:translateY(18px); animation:riseIn 1s 1.1s var(--ease) forwards; }
+    .hero-caption h1 { margin:0; color:rgba(255,255,255,.94); font-size:clamp(24px,3.4vw,40px); font-weight:500; letter-spacing:-.03em; line-height:1.12; }
     .album-status { margin-top:14px !important; font:10px var(--mono); letter-spacing:.18em; text-transform:uppercase; color:rgba(255,255,255,.55); }
     .hero-caption p { margin:12px 0 0; color:var(--muted); font:10px var(--mono); letter-spacing:.2em; text-transform:uppercase; }
-    .hero-actions { margin-top:clamp(20px,3vh,32px); display:flex; align-items:center; justify-content:center; gap:12px; opacity:0; transform:translateY(16px); animation:riseIn .9s 1.3s var(--ease) forwards; }
-    .button { min-height:48px; padding:0 22px; border-radius:99px; display:inline-flex; align-items:center; justify-content:center; gap:14px; font:10px var(--mono); letter-spacing:.12em; text-transform:uppercase; transition:transform .3s var(--ease),background .3s ease,border-color .3s ease,color .3s ease,box-shadow .3s ease; }
+    .hero-actions { margin-top:clamp(18px,2.5vh,26px); display:flex; align-items:center; justify-content:center; gap:12px; opacity:0; transform:translateY(16px); animation:riseIn .9s 1.3s var(--ease) forwards; }
+    .button { min-height:48px; padding:0 22px; border-radius:12px; display:inline-flex; align-items:center; justify-content:center; gap:14px; font:10px var(--mono); letter-spacing:.12em; text-transform:uppercase; transition:transform .3s var(--ease),background .3s ease,border-color .3s ease,color .3s ease,box-shadow .3s ease; }
     .button:hover { transform:translateY(-3px); }
     .button-primary { background:#f2f2ef; color:#070707; border:1px solid #f2f2ef; box-shadow:0 0 32px rgba(255,255,255,.1); }
     .button-primary:hover { background:#fff; box-shadow:0 0 42px rgba(255,255,255,.22); }
@@ -116,31 +116,31 @@
     .button-ghost:hover { border-color:rgba(255,255,255,.55); background:rgba(255,255,255,.08); }
     .button-arrow { font-size:15px; line-height:1; transition:transform .3s var(--ease); }
     .button:hover .button-arrow { transform:translate(3px,-2px); }
-    .scroll-cue { position:absolute; bottom:32px; left:50%; transform:translateX(-50%); display:flex; align-items:center; gap:12px; color:rgba(255,255,255,.42); font:9px var(--mono); letter-spacing:.2em; text-transform:uppercase; opacity:0; animation:riseIn .7s 2.2s forwards; }
+    .scroll-cue { position:absolute; bottom:32px; left:50%; transform:translateX(-50%); display:flex; align-items:center; gap:12px; color:rgba(255,255,255,.60); font:9px var(--mono); letter-spacing:.2em; text-transform:uppercase; opacity:0; animation:riseIn .7s 2.2s forwards; }
     .scroll-cue i { width:1px; height:33px; background:linear-gradient(to bottom,rgba(255,255,255,.8),transparent); transform-origin:top; animation:scrollPulse 1.8s ease-in-out infinite; }
 
     .ticker { overflow:hidden; border-top:1px solid var(--line); border-bottom:1px solid var(--line); background:rgba(255,255,255,.018); }
     .ticker-track { width:max-content; display:flex; align-items:center; gap:44px; padding:18px 0; animation:ticker 32s linear infinite; }
-    .ticker span { color:rgba(255,255,255,.43); font:10px var(--mono); letter-spacing:.22em; text-transform:uppercase; white-space:nowrap; }
+    .ticker span { color:rgba(255,255,255,.60); font:10px var(--mono); letter-spacing:.22em; text-transform:uppercase; white-space:nowrap; }
     .ticker b { width:4px; height:4px; border-radius:50%; background:rgba(255,255,255,.6); }
 
 
 
     /* NEO music archive + player */
-    .music { padding:clamp(86px,10vw,142px) clamp(18px,5.8vw,86px) clamp(100px,12vw,160px); max-width:1700px; margin:0 auto; position:relative; }
+    .music { padding:clamp(64px,7vw,96px) clamp(18px,5.8vw,86px) clamp(64px,8vw,104px); max-width:1700px; margin:0 auto; position:relative; }
     .music::before { content:""; position:absolute; width:52vw; max-width:760px; aspect-ratio:1; left:-18%; top:18%; border-radius:50%; background:rgba(180,190,210,.055); filter:blur(105px); pointer-events:none; }
     .music-head { display:flex; align-items:flex-end; justify-content:space-between; gap:28px; margin-bottom:clamp(30px,4vw,52px); position:relative; z-index:1; }
-    .music-title { margin:0; font-size:clamp(42px,7vw,86px); line-height:.94; font-weight:500; letter-spacing:-.085em; text-transform:uppercase; }
+    .music-title { margin:0; font-size:clamp(42px,7vw,86px); line-height:.94; font-weight:500; letter-spacing:-.06em; text-transform:uppercase; }
     .music-title span { color:rgba(255,255,255,.35); }
     .music-subtitle { max-width:240px; margin:0 0 4px; color:var(--muted); font-size:12px; line-height:1.8; }
     .music-add[hidden] { display:none !important; }
-    .music-add { display:inline-flex; align-items:center; gap:10px; min-height:42px; padding:0 15px; border:1px solid rgba(255,255,255,.25); border-radius:999px; background:rgba(255,255,255,.035); color:#f4f4f1; font:9px var(--mono); letter-spacing:.13em; text-transform:uppercase; cursor:pointer; transition:background .25s ease,border-color .25s ease,transform .25s var(--ease); white-space:nowrap; }
+    .music-add { display:inline-flex; align-items:center; gap:10px; min-height:42px; padding:0 15px; border:1px solid rgba(255,255,255,.25); border-radius:10px; background:rgba(255,255,255,.035); color:#f4f4f1; font:9px var(--mono); letter-spacing:.13em; text-transform:uppercase; cursor:pointer; transition:background .25s ease,border-color .25s ease,transform .25s var(--ease); white-space:nowrap; }
     .music-add:hover { transform:translateY(-2px); border-color:rgba(255,255,255,.65); background:rgba(255,255,255,.09); }
     .music-add .plus { font-size:17px; line-height:0; }
-    .music-layout { display:grid; grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr); gap:clamp(14px,2vw,26px); position:relative; z-index:1; }
+    .music-layout { display:grid; grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr); gap:clamp(14px,2vw,26px); position:relative; z-index:1; align-items:start; }
     .player-console,.playlist-console { min-width:0; border:1px solid rgba(255,255,255,.13); border-radius:10px; background:linear-gradient(145deg,rgba(255,255,255,.075),rgba(255,255,255,.018) 46%,rgba(255,255,255,.035)); box-shadow:0 26px 90px rgba(0,0,0,.34),inset 0 1px 0 rgba(255,255,255,.08); backdrop-filter:blur(18px); -webkit-backdrop-filter:blur(18px); }
     .player-console { padding:clamp(18px,2.6vw,34px); display:flex; flex-direction:column; }
-    .player-topline { display:flex; align-items:center; justify-content:space-between; gap:16px; color:rgba(255,255,255,.43); font:9px var(--mono); letter-spacing:.16em; text-transform:uppercase; }
+    .player-topline { display:flex; align-items:center; justify-content:space-between; gap:16px; color:rgba(255,255,255,.60); font:9px var(--mono); letter-spacing:.16em; text-transform:uppercase; }
     .player-live { display:flex; align-items:center; gap:8px; }
     .player-live i { width:5px; height:5px; border-radius:50%; background:#dfe4e8; box-shadow:0 0 12px rgba(255,255,255,.7); }
     .player-art { position:relative; margin:23px 0 24px; width:100%; aspect-ratio:1.22; overflow:hidden; border:1px solid rgba(255,255,255,.14); border-radius:5px; display:grid; place-items:center; background:radial-gradient(circle at 50% 45%,rgba(220,225,235,.16),transparent 29%),radial-gradient(circle at 50% 50%,#24262a,#0d0e10 58%,#080808); }
@@ -162,7 +162,7 @@
     .player-console.is-playing .visualizer { opacity:.9; }
     .player-console.is-playing .visualizer span { animation:equalize .68s ease-in-out infinite alternate; animation-delay:var(--delay,0s); }
     .player-console.is-playing .visualizer.is-live span { animation:none; transition:height 65ms linear; }
-    .player-progress { display:flex; align-items:center; gap:11px; color:rgba(255,255,255,.42); font:9px var(--mono); font-variant-numeric:tabular-nums; }
+    .player-progress { display:flex; align-items:center; gap:11px; color:rgba(255,255,255,.60); font:9px var(--mono); font-variant-numeric:tabular-nums; }
     .player-progress input,.player-volume input { width:100%; min-width:0; height:3px; margin:0; appearance:none; -webkit-appearance:none; background:linear-gradient(90deg,#f1f1ee 0%,#f1f1ee var(--fill,0%),rgba(255,255,255,.17) var(--fill,0%),rgba(255,255,255,.17) 100%); border-radius:99px; cursor:pointer; }
     .player-progress input::-webkit-slider-thumb,.player-volume input::-webkit-slider-thumb { appearance:none; width:10px; height:10px; border-radius:50%; background:#f6f6f3; box-shadow:0 0 0 4px rgba(255,255,255,.08); }
     .player-progress input::-moz-range-thumb,.player-volume input::-moz-range-thumb { width:10px; height:10px; border:0; border-radius:50%; background:#f6f6f3; box-shadow:0 0 0 4px rgba(255,255,255,.08); }
@@ -174,14 +174,14 @@
     .player-control-main:hover:not(:disabled) { background:#fff; color:#050505; }
     .player-volume { width:100%; display:flex; align-items:center; justify-content:flex-end; gap:10px; color:rgba(255,255,255,.5); }
     .player-volume input { max-width:92px; }
-    .player-foot { display:flex; align-items:center; justify-content:space-between; gap:14px; margin-top:auto; padding-top:10px; color:rgba(255,255,255,.34); font:8px var(--mono); letter-spacing:.14em; text-transform:uppercase; }
-    .player-share { padding:5px 10px; border:1px solid rgba(255,255,255,.16); border-radius:99px; background:transparent; color:rgba(255,255,255,.68); font:8px var(--mono); letter-spacing:.12em; text-transform:uppercase; cursor:pointer; transition:color .2s ease,border-color .2s ease,background .2s ease; }
+    .player-foot { display:flex; align-items:center; justify-content:space-between; gap:14px; margin-top:14px; padding-top:10px; color:rgba(255,255,255,.34); font:8px var(--mono); letter-spacing:.14em; text-transform:uppercase; }
+    .player-share { padding:7px 11px; border:1px solid rgba(255,255,255,.16); border-radius:8px; background:transparent; color:rgba(255,255,255,.68); font:8px var(--mono); letter-spacing:.12em; text-transform:uppercase; cursor:pointer; transition:color .2s ease,border-color .2s ease,background .2s ease; }
     .player-share:hover { color:#fff; border-color:rgba(255,255,255,.48); background:rgba(255,255,255,.06); }
     .playlist-console { padding:clamp(17px,2.3vw,30px); display:flex; flex-direction:column; }
     .playlist-heading { display:flex; justify-content:space-between; align-items:center; gap:14px; padding-bottom:18px; border-bottom:1px solid rgba(255,255,255,.10); }
     .playlist-heading h3 { margin:0; color:rgba(255,255,255,.92); font-size:16px; font-weight:500; letter-spacing:-.03em; }
     .playlist-heading span { color:rgba(255,255,255,.4); font:9px var(--mono); letter-spacing:.12em; }
-    .playlist-status { min-height:24px; margin:14px 0 4px; color:rgba(255,255,255,.42); font:9px var(--mono); letter-spacing:.08em; }
+    .playlist-status { min-height:24px; margin:14px 0 4px; color:rgba(255,255,255,.60); font:9px var(--mono); letter-spacing:.08em; }
     .playlist { display:flex; flex-direction:column; gap:4px; }
     .track-row { width:100%; display:grid; grid-template-columns:28px 46px minmax(0,1fr) 34px; align-items:center; gap:13px; padding:10px 9px; border:1px solid transparent; border-radius:5px; background:transparent; color:#f5f5f3; text-align:left; cursor:pointer; transition:background .25s ease,border-color .25s ease; }
     .track-row:hover { background:rgba(255,255,255,.045); }
@@ -191,9 +191,9 @@
     .track-thumb img { width:100%; height:100%; object-fit:cover; }
     .track-copy { min-width:0; }
     .track-name { display:block; overflow:hidden; color:rgba(255,255,255,.9); font-size:12px; font-weight:600; text-overflow:ellipsis; white-space:nowrap; }
-    .track-by { display:block; overflow:hidden; margin-top:5px; color:rgba(255,255,255,.42); font:9px var(--mono); text-overflow:ellipsis; white-space:nowrap; }
+    .track-by { display:block; overflow:hidden; margin-top:5px; color:rgba(255,255,255,.60); font:9px var(--mono); text-overflow:ellipsis; white-space:nowrap; }
     .track-duration { color:rgba(255,255,255,.4); font:9px var(--mono); text-align:right; }
-    .track-empty { padding:36px 16px; border:1px dashed rgba(255,255,255,.13); border-radius:6px; text-align:center; color:rgba(255,255,255,.42); }
+    .track-empty { padding:36px 16px; border:1px dashed rgba(255,255,255,.13); border-radius:6px; text-align:center; color:rgba(255,255,255,.60); }
     .track-empty b { display:block; margin-bottom:8px; color:rgba(255,255,255,.78); font-size:13px; font-weight:500; }
     .track-empty span { font-size:10px; line-height:1.7; }
     .music-legal[hidden] { display:none !important; }
@@ -203,7 +203,7 @@
     .track-dialog::backdrop { background:rgba(0,0,0,.78); backdrop-filter:blur(10px); }
     .track-dialog-inner { padding:clamp(21px,4vw,34px); }
     .dialog-top { display:flex; align-items:flex-start; justify-content:space-between; gap:16px; margin-bottom:26px; }
-    .dialog-kicker { margin:0 0 8px; color:rgba(255,255,255,.42); font:9px var(--mono); letter-spacing:.18em; text-transform:uppercase; }
+    .dialog-kicker { margin:0 0 8px; color:rgba(255,255,255,.60); font:9px var(--mono); letter-spacing:.18em; text-transform:uppercase; }
     .dialog-title { margin:0; font-size:clamp(27px,5vw,38px); font-weight:500; letter-spacing:-.07em; }
     .dialog-close { width:34px; height:34px; border:1px solid rgba(255,255,255,.18); border-radius:50%; background:transparent; color:white; cursor:pointer; font-size:18px; }
     .upload-fields { display:grid; gap:15px; }
@@ -255,10 +255,10 @@
       .dialog-actions button { width:100%; }
     }
 
-    .works { padding:clamp(92px,12vw,164px) clamp(20px,6vw,90px) clamp(100px,13vw,180px); max-width:1700px; margin:0 auto; }
+    .works { padding:clamp(64px,8vw,104px) clamp(20px,6vw,90px) clamp(72px,9vw,120px); max-width:1700px; margin:0 auto; }
     .section-head { display:flex; align-items:flex-end; justify-content:space-between; gap:30px; margin-bottom:clamp(34px,5vw,64px); }
-    .section-kicker { margin:0 0 17px; color:rgba(255,255,255,.42); font:10px var(--mono); letter-spacing:.2em; text-transform:uppercase; }
-    .section-title { margin:0; font-size:clamp(40px,7.5vw,96px); line-height:.92; font-weight:500; letter-spacing:-.085em; text-transform:uppercase; }
+    .section-kicker { margin:0 0 17px; color:rgba(255,255,255,.60); font:10px var(--mono); letter-spacing:.2em; text-transform:uppercase; }
+    .section-title { margin:0; font-size:clamp(40px,7.5vw,96px); line-height:.92; font-weight:500; letter-spacing:-.06em; text-transform:uppercase; }
     .section-note { max-width:215px; margin:0 0 5px; color:var(--muted); font-size:12px; line-height:1.8; }
     .works-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(12px,1.6vw,24px); }
     .work-card { min-width:0; position:relative; aspect-ratio:.79; overflow:hidden; background:#111; border:1px solid rgba(255,255,255,.10); border-radius:3px; transform-style:preserve-3d; will-change:transform; opacity:0; transform:translateY(34px); transition:opacity .8s var(--ease),transform .8s var(--ease),border-color .4s ease; }
@@ -275,7 +275,7 @@
     .work-type { margin:0 0 9px; color:rgba(255,255,255,.58); font:9px var(--mono); letter-spacing:.17em; text-transform:uppercase; }
     .work-title { margin:0; color:#fff; font-size:clamp(17px,2vw,26px); font-weight:600; letter-spacing:-.055em; line-height:1.13; text-transform:uppercase; }
 
-    .statement { min-height:390px; padding:90px 24px; display:grid; place-items:center; text-align:center; position:relative; overflow:hidden; border-top:1px solid var(--line); border-bottom:1px solid var(--line); background:radial-gradient(ellipse at 50% 50%,rgba(255,255,255,.07),transparent 48%),#080808; }
+    .statement { min-height:320px; padding:64px 24px; display:grid; place-items:center; text-align:center; position:relative; overflow:hidden; border-top:1px solid var(--line); border-bottom:1px solid var(--line); background:radial-gradient(ellipse at 50% 50%,rgba(255,255,255,.07),transparent 48%),#080808; }
     .statement::before,.statement::after { content:""; position:absolute; width:min(70vw,780px); aspect-ratio:1; border:1px solid rgba(255,255,255,.08); border-radius:50%; animation:statementOrbit 48s linear infinite; }
     .statement::after { width:min(52vw,580px); border-color:rgba(255,255,255,.055); animation-direction:reverse; }
     .statement-inner { position:relative; z-index:1; max-width:870px; }
@@ -283,21 +283,18 @@
     .statement h2 { margin:22px 0 0; font-size:clamp(34px,6.3vw,76px); font-weight:400; letter-spacing:-.075em; line-height:1.05; }
     .statement h2 span { color:rgba(255,255,255,.38); }
 
-    .follow { padding:clamp(95px,13vw,170px) 24px 75px; text-align:center; position:relative; overflow:hidden; }
+    .follow { padding:clamp(72px,9vw,120px) 24px 56px; text-align:center; position:relative; overflow:hidden; }
     .follow::before { content:""; position:absolute; width:600px; max-width:90vw; aspect-ratio:1; border-radius:50%; left:50%; top:40%; transform:translate(-50%,-50%); background:rgba(255,255,255,.06); filter:blur(100px); pointer-events:none; }
     .follow-inner { position:relative; z-index:1; }
-    .follow h2 { margin:0 auto; max-width:1000px; font-size:clamp(43px,9vw,116px); line-height:.9; letter-spacing:-.09em; text-transform:uppercase; font-weight:500; }
+    .follow h2 { margin:0 auto; max-width:1000px; font-size:clamp(43px,9vw,116px); line-height:.94; letter-spacing:-.055em; word-spacing:.05em; text-transform:uppercase; font-weight:500; }
     .follow-handle { margin:24px 0 32px; color:rgba(255,255,255,.53); font:11px var(--mono); letter-spacing:.16em; }
     .follow .button { min-height:54px; padding:0 28px; }
-    .site-footer { width:min(100%,1500px); margin:0 auto; padding:22px clamp(22px,5vw,76px) 28px; border-top:1px solid var(--line); display:flex; align-items:center; justify-content:space-between; gap:20px; color:rgba(255,255,255,.42); font:9px var(--mono); letter-spacing:.12em; text-transform:uppercase; }
+    .site-footer { width:min(100%,1500px); margin:0 auto; padding:22px clamp(22px,5vw,76px) 28px; border-top:1px solid var(--line); display:flex; align-items:center; justify-content:space-between; gap:20px; color:rgba(255,255,255,.60); font:9px var(--mono); letter-spacing:.12em; text-transform:uppercase; }
     .footer-brand { display:flex; align-items:center; gap:13px; }
     .footer-brand img { width:48px; filter:brightness(.82); }
     .social-links { display:flex; align-items:center; gap:16px; }
-    .social-links a { color:rgba(255,255,255,.6); font-size:1.2em; transition:color .2s ease; }
+    .social-links a { color:rgba(255,255,255,.66); font:9px var(--mono); letter-spacing:.14em; text-transform:uppercase; padding:10px 4px; transition:color .2s ease; }
     .social-links a:hover { color:rgba(255,255,255,.9); }
-    .visitor-count { display:flex; align-items:center; gap:9px; white-space:nowrap; }
-    .visitor-dot { width:5px; height:5px; border-radius:50%; background:#bfc0c2; box-shadow:0 0 10px rgba(255,255,255,.6); }
-    #visitor-number { color:rgba(255,255,255,.8); font-size:11px; }
     .back-top { transition:color .2s ease; }
     .back-top:hover { color:#fff; }
 
@@ -355,7 +352,6 @@
       .follow { padding:100px 20px 65px; }
       .follow h2 { font-size:clamp(47px,13vw,72px); }
       .site-footer { padding:20px; flex-wrap:wrap; font-size:8px; }
-      .visitor-count { margin-left:auto; }
     }
     @media (prefers-reduced-motion: reduce) {
       *,*::before,*::after { scroll-behavior:auto !important; animation-duration:.01ms !important; animation-iteration-count:1 !important; transition-duration:.01ms !important; }
@@ -420,7 +416,7 @@
       <div class="hero-atmosphere" aria-hidden="true"></div>
       <div class="hero-grid" aria-hidden="true"></div>
       <div class="hero-content">
-        <p class="eyebrow">Independent music · visual worlds</p>
+        <p class="eyebrow">Late-night R&amp;B · trap soul</p>
         <div class="logo-stage" aria-label="NEO identity">
           <div class="orbit" aria-hidden="true"></div>
           <div class="orbit orbit-two" aria-hidden="true"></div>
@@ -431,22 +427,22 @@
           </div>
         </div>
         <div class="hero-caption">
-          <h1 id="hero-title">New music loading...</h1>
-          <p>Sound &nbsp;·&nbsp; Image &nbsp;·&nbsp; Feeling</p>
-          <p class="album-status">NO NAME YET — the debut album is in progress · Track 01 complete</p>
+          <h1 id="hero-title">I got no name yet,<br>but I got a sound.</h1>
+          <p>Contemporary R&amp;B / trap soul / neo-soul</p>
+          <p class="album-status">NO NAME YET — debut album in progress · 2 of 8 tracks complete</p>
         </div>
         <div class="hero-actions">
-          <a class="button button-primary" href="#works">Explore the works <span class="button-arrow">↘</span></a>
+          <a class="button button-primary" href="#music">Listen first <span class="button-arrow">↘</span></a>
           <a class="button button-ghost" href="https://www.tiktok.com/@neoneo4197" target="_blank" rel="noopener noreferrer">Follow on TikTok <span class="button-arrow">↗</span></a>
         </div>
       </div>
-      <a class="scroll-cue" href="#works"><i></i> Scroll to explore</a>
+      <a class="scroll-cue" href="#music"><i></i> Scroll to listen</a>
     </section>
 
     <div class="ticker" aria-hidden="true">
       <div class="ticker-track">
-        <span>NEO / Sound in motion</span><b></b><span>New music loading</span><b></b><span>Sound · Image · Feeling</span><b></b><span>NEO / Sound in motion</span><b></b><span>New music loading</span><b></b><span>Sound · Image · Feeling</span><b></b>
-        <span>NEO / Sound in motion</span><b></b><span>New music loading</span><b></b><span>Sound · Image · Feeling</span><b></b><span>NEO / Sound in motion</span><b></b><span>New music loading</span><b></b><span>Sound · Image · Feeling</span><b></b>
+        <span>NO NAME YET</span><b></b><span>Track 01 — No Name Yet</span><b></b><span>Track 02 — First Take</span><b></b><span>2 of 8 complete</span><b></b><span>NO NAME YET</span><b></b><span>Track 01 — No Name Yet</span><b></b><span>Track 02 — First Take</span><b></b><span>2 of 8 complete</span><b></b>
+        <span>NO NAME YET</span><b></b><span>Track 01 — No Name Yet</span><b></b><span>Track 02 — First Take</span><b></b><span>2 of 8 complete</span><b></b><span>NO NAME YET</span><b></b><span>Track 01 — No Name Yet</span><b></b><span>Track 02 — First Take</span><b></b><span>2 of 8 complete</span><b></b>
       </div>
     </div>
 
@@ -455,11 +451,11 @@
     <section class="music" id="music" aria-labelledby="music-title">
       <div class="music-head reveal">
         <div>
-          <p class="section-kicker">01 / The sound archive</p>
+          <p class="section-kicker">01 / NO NAME YET — the album so far</p>
           <h2 class="music-title" id="music-title">Listen to<br>NEO<span>.</span></h2>
         </div>
         <div class="music-head-right">
-          <p class="music-subtitle">The music, in its own space. Listen to the releases and enter the NEO sound.</p>
+          <p class="music-subtitle">Two tracks from NO NAME YET, the eight-song debut album in progress. Press play — this is the sound so far.</p>
           <button class="music-add" id="open-track-dialog" type="button" hidden><span class="plus" aria-hidden="true">+</span> Add a track</button>
         </div>
       </div>
@@ -467,16 +463,16 @@
       <div class="music-layout reveal">
         <section class="player-console" id="player-console" aria-label="NEO audio player">
           <div class="player-topline"><span>NEO / AUDIO PLAYER</span><span class="player-live"><i></i> <span id="player-state">READY</span></span></div>
-          <div class="player-art" id="player-art">
+          <div class="player-art has-cover" id="player-art">
             <div class="player-art-glow" aria-hidden="true"></div>
             <div class="player-art-mark" aria-hidden="true">NEO</div>
-            <img id="player-cover" alt="" hidden>
+            <img id="player-cover" src="/assets/no-name-yet-cover.webp" alt="No Name Yet — cover artwork">
           </div>
           <div class="player-meta">
             <div class="player-track-copy">
-              <p class="player-track-label">NOW PLAYING</p>
-              <h3 class="player-track-title" id="player-title">Select a track</h3>
-              <p class="player-track-artist" id="player-artist">New music loading...</p>
+              <p class="player-track-label" id="player-track-label">FEATURED TRACK</p>
+              <h3 class="player-track-title" id="player-title">No Name Yet</h3>
+              <p class="player-track-artist" id="player-artist">NEO · NO NAME YET</p>
             </div>
             <span class="player-quality">ORIGINAL AUDIO</span>
           </div>
@@ -485,19 +481,19 @@
             <span id="player-current-time">00:00</span>
             <label class="sr-only" for="player-seek">Track progress</label>
             <input id="player-seek" type="range" min="0" max="1000" value="0" step="1" style="--fill:0%" disabled>
-            <span id="player-duration">00:00</span>
+            <span id="player-duration">02:39</span>
           </div>
           <div class="player-controls">
-            <button class="player-control" id="player-prev" type="button" aria-label="Previous track" disabled>↶</button>
+            <button class="player-control" id="player-prev" type="button" aria-label="Previous track" disabled><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 20 9 12l10-8v16Z" fill="currentColor" stroke="none"/><path d="M5 5v14"/></svg></button>
             <button class="player-control player-control-main" id="player-toggle" type="button" aria-label="Play" disabled>▶</button>
-            <button class="player-control" id="player-next" type="button" aria-label="Next track" disabled>↷</button>
+            <button class="player-control" id="player-next" type="button" aria-label="Next track" disabled><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 4 10 8-10 8V4Z" fill="currentColor" stroke="none"/><path d="M19 5v14"/></svg></button>
           </div>
           <div class="player-volume">
             <span aria-hidden="true">VOL</span>
             <label class="sr-only" for="player-volume">Volume</label>
             <input id="player-volume" type="range" min="0" max="1" value=".82" step=".01" style="--fill:82%">
           </div>
-          <div class="player-foot"><span>Sound in motion</span><button class="player-share" id="player-share" type="button" aria-label="Share NEO">Share ↗</button><span id="player-track-count">0 TRACKS</span></div>
+          <div class="player-foot"><span>NO NAME YET</span><button class="player-share" id="player-share" type="button" aria-label="Share NEO">Share ↗</button><span id="player-track-count">0 TRACKS</span></div>
           <audio id="neo-audio" preload="metadata" crossorigin="anonymous"></audio>
         </section>
 
@@ -515,29 +511,29 @@
     <section class="works" id="works" aria-labelledby="works-title">
       <div class="section-head reveal">
         <div>
-          <p class="section-kicker">02 / The visual archive</p>
-          <h2 class="section-title" id="works-title">Selected<br>works<span style="color:rgba(255,255,255,.34)">.</span></h2>
+          <p class="section-kicker">02 / Visuals</p>
+          <h2 class="section-title" id="works-title">Frames from<br>the feed<span style="color:rgba(255,255,255,.34)">.</span></h2>
         </div>
-        <p class="section-note">A collection of sounds, frames and moments. Step into the NEO world.</p>
+        <p class="section-note">Six frames from @neoneo4197 on TikTok — the visual side of the same nights.</p>
       </div>
       <div class="works-grid" id="works-grid">
         <a class="work-card" href="https://www.tiktok.com/@neoneo4197" target="_blank" rel="noopener noreferrer" aria-label="Discover Different Gravity on TikTok">
-          <img src="/assets/work-001.webp" alt="Different Gravity — night scene artwork" loading="lazy" decoding="async"><span class="work-index">NEO / 001</span><span class="work-open">↗</span><div class="work-info"><p class="work-type">Visual / 001</p><h3 class="work-title">Different<br>Gravity</h3></div>
+          <img src="/assets/work-001.webp" alt="Different Gravity — night scene artwork" loading="lazy" decoding="async"><span class="work-index">NEO / 001</span><span class="work-open">↗</span><div class="work-info"><h3 class="work-title">Different<br>Gravity</h3></div>
         </a>
         <a class="work-card" href="https://www.tiktok.com/@neoneo4197" target="_blank" rel="noopener noreferrer" aria-label="Discover Half of Me on TikTok">
-          <img src="/assets/work-002.webp" alt="Half of Me — blue light artwork" loading="lazy" decoding="async"><span class="work-index">NEO / 002</span><span class="work-open">↗</span><div class="work-info"><p class="work-type">Visual / 002</p><h3 class="work-title">Half of Me</h3></div>
+          <img src="/assets/work-002.webp" alt="Half of Me — blue light artwork" loading="lazy" decoding="async"><span class="work-index">NEO / 002</span><span class="work-open">↗</span><div class="work-info"><h3 class="work-title">Half of Me</h3></div>
         </a>
         <a class="work-card" href="https://www.tiktok.com/@neoneo4197" target="_blank" rel="noopener noreferrer" aria-label="Discover Yeah You on TikTok">
-          <img src="/assets/work-003.webp" alt="Yeah You — monochrome portrait artwork" loading="lazy" decoding="async"><span class="work-index">NEO / 003</span><span class="work-open">↗</span><div class="work-info"><p class="work-type">Visual / 003</p><h3 class="work-title">Yeah You</h3></div>
+          <img src="/assets/work-003.webp" alt="Yeah You — monochrome portrait artwork" loading="lazy" decoding="async"><span class="work-index">NEO / 003</span><span class="work-open">↗</span><div class="work-info"><h3 class="work-title">Yeah You</h3></div>
         </a>
         <a class="work-card" href="https://www.tiktok.com/@neoneo4197" target="_blank" rel="noopener noreferrer" aria-label="Discover Different Skies on TikTok">
-          <img src="/assets/work-004.webp" alt="Different Skies — stormy monochrome sky artwork" loading="lazy" decoding="async"><span class="work-index">NEO / 004</span><span class="work-open">↗</span><div class="work-info"><p class="work-type">Visual / 004</p><h3 class="work-title">Different<br>Skies</h3></div>
+          <img src="/assets/work-004.webp" alt="Different Skies — stormy monochrome sky artwork" loading="lazy" decoding="async"><span class="work-index">NEO / 004</span><span class="work-open">↗</span><div class="work-info"><h3 class="work-title">Different<br>Skies</h3></div>
         </a>
         <a class="work-card" href="https://www.tiktok.com/@neoneo4197" target="_blank" rel="noopener noreferrer" aria-label="Discover Drift Through the Night on TikTok">
-          <img src="/assets/work-005.webp" alt="Drift Through the Night — car in a night scene" loading="lazy" decoding="async"><span class="work-index">NEO / 005</span><span class="work-open">↗</span><div class="work-info"><p class="work-type">Visual / 005</p><h3 class="work-title">Drift Through<br>the Night</h3></div>
+          <img src="/assets/work-005.webp" alt="Drift Through the Night — car in a night scene" loading="lazy" decoding="async"><span class="work-index">NEO / 005</span><span class="work-open">↗</span><div class="work-info"><h3 class="work-title">Drift Through<br>the Night</h3></div>
         </a>
         <a class="work-card" href="https://www.tiktok.com/@neoneo4197" target="_blank" rel="noopener noreferrer" aria-label="Discover You Know on TikTok">
-          <img src="/assets/work-006.webp" alt="You Know — shadowy monochrome artwork" loading="lazy" decoding="async"><span class="work-index">NEO / 006</span><span class="work-open">↗</span><div class="work-info"><p class="work-type">Visual / 006</p><h3 class="work-title">You Know</h3></div>
+          <img src="/assets/work-006.webp" alt="You Know — shadowy monochrome artwork" loading="lazy" decoding="async"><span class="work-index">NEO / 006</span><span class="work-open">↗</span><div class="work-info"><h3 class="work-title">You Know</h3></div>
         </a>
       </div>
     </section>
@@ -551,8 +547,8 @@
 
     <section class="follow" id="follow" aria-labelledby="follow-title">
       <div class="follow-inner reveal">
-        <p class="section-kicker">03 / Stay close</p>
-        <h2 id="follow-title">The next<br>sound is<br>on its way<span style="color:rgba(255,255,255,.35)">.</span></h2>
+        <p class="section-kicker">03 / Next track</p>
+        <h2 id="follow-title">Bedroom<br>Lights<br>is next<span style="color:rgba(255,255,255,.35)">.</span></h2>
         <p class="follow-handle">TIKTOK &nbsp; / &nbsp; @NEONEO4197</p>
         <a class="button button-primary" href="https://www.tiktok.com/@neoneo4197" target="_blank" rel="noopener noreferrer">Follow NEO <span class="button-arrow">↗</span></a>
       </div>
@@ -608,15 +604,12 @@
   </dialog>
 
   <footer class="site-footer">
-    <a href="#home" class="footer-brand"><img class="logo" src="/assets/neo-logo.png" alt="NEO"><span>Independent music project</span></a>
-    <div class="visitor-count" title="Unique browser profiles counted by the website">
-      <i class="visitor-dot" aria-hidden="true"></i><span>Visitors</span><strong id="visitor-number" aria-live="polite">—</strong>
-    </div>
+    <a href="#home" class="footer-brand"><img class="logo" src="/assets/neo-logo.png" alt="NEO"><span>© 2026 NEO · NO NAME YET in progress</span></a>
     <a class="back-top" href="#home">Back to top ↑</a>
     <div class="social-links">
-      <a href="https://www.tiktok.com/@neoneo4197" target="_blank" rel="noopener noreferrer" title="TikTok" class="social-tiktok">&#x1F3AC;</a>
-      <a href="https://instagram.com/neomusicproject" target="_blank" rel="noopener noreferrer" title="Instagram" class="social-instagram">&#xF0;</a>
-      <a href="https://open.spotify.com/artist/1d1jJZWdmFQdAb3GZphCsg" target="_blank" rel="noopener noreferrer" title="Spotify" class="social-spotify">&#xF8;</a>
+      <a href="https://www.tiktok.com/@neoneo4197" target="_blank" rel="noopener noreferrer">TikTok ↗</a>
+      <a href="https://instagram.com/neomusicproject" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+      <a href="https://open.spotify.com/artist/1d1jJZWdmFQdAb3GZphCsg" target="_blank" rel="noopener noreferrer">Spotify ↗</a>
     </div>
   </footer>
 
@@ -762,7 +755,9 @@
         player.classList.toggle('is-playing', playing);
         playToggle.textContent = playing ? 'Ⅱ' : '▶';
         playToggle.setAttribute('aria-label', playing ? 'Pause' : 'Play');
-        playState.textContent = playing ? 'PLAYING' : (activeTrack >= 0 ? 'PAUSED' : 'READY');
+        playState.textContent = playing ? 'PLAYING' : (audio.currentTime > 0 ? 'PAUSED' : 'READY');
+        const trackLabel = document.getElementById('player-track-label');
+        if (trackLabel) trackLabel.textContent = playing ? 'NOW PLAYING' : 'FEATURED TRACK';
       };
       const renderTracks = () => {
         trackCount.textContent = `${tracks.length} TRACK${tracks.length === 1 ? '' : 'S'}`;
@@ -825,6 +820,12 @@
           if (!response.ok) throw new Error(`Archive request failed (${response.status}).`);
           const data = await response.json();
           tracks = Array.isArray(data.tracks) ? data.tracks : [];
+          // Album order, not upload order: track 01 first.
+          const albumOrder = ['no name yet', 'first take', 'bedroom lights'];
+          tracks.sort((a, b) => {
+            const rank = t => { const i = albumOrder.indexOf(String(t.title || '').toLowerCase()); return i === -1 ? albumOrder.length : i; };
+            return rank(a) - rank(b);
+          });
           if (!tracks.length) tracks = [{ id:'no-name-yet', title:'No Name Yet', artist:'NEO', audioUrl:'https://9wojkf67larksyra.public.blob.vercel-storage.com/audio%3A71a18be4-adcc-430e-a426-62b68779719d-NXfEucfA1d6kLK6O2HE3pVcHTniVzw', coverUrl:'/assets/no-name-yet-cover.webp', duration:159 }];
           playlistStatus.textContent = tracks.length
             ? `${tracks.length} RELEASE${tracks.length === 1 ? '' : 'S'} AVAILABLE`
@@ -832,6 +833,15 @@
           playlistStatus.removeAttribute('title');
           renderTracks();
           controls.forEach(control => control.disabled = !tracks.length);
+          // Resting state shows the featured track with its cover; no autoplay.
+          if (tracks.length && activeTrack < 0) {
+            activeTrack = 0;
+            audio.src = tracks[0].audioUrl;
+            audio.preload = 'metadata';
+            timeDuration.textContent = formatTime(Number(tracks[0].duration));
+            updateActiveTrack();
+            setPlayerState(false);
+          }
         } catch (error) {
           tracks = [];
           renderTracks();
@@ -917,7 +927,7 @@
           const current = tracks[activeTrack];
           const shareData = {
             title: current ? `${current.title} — ${current.artist || 'NEO'}` : 'NEO — New Music Loading',
-            text: current ? `Listen to ${current.title} by ${current.artist || 'NEO'}` : 'Sound · Image · Feeling — NEO',
+            text: current ? `Listen to ${current.title} by ${current.artist || 'NEO'}` : 'I got no name yet, but I got a sound — NEO',
             url: window.location.origin + window.location.pathname
           };
           if (navigator.share) {
@@ -1074,13 +1084,8 @@
 
 
       // D1-backed unique visitor count. Gracefully falls back when the database is not configured.
-      const visitorNode = document.getElementById('visitor-number');
-      fetch('/api/visitors', { method:'GET', credentials:'same-origin', cache:'no-store' })
-        .then(response => { if (!response.ok) throw new Error('counter unavailable'); return response.json(); })
-        .then(data => {
-          if (Number.isFinite(Number(data.visitors))) visitorNode.textContent = Number(data.visitors).toLocaleString();
-        })
-        .catch(() => { visitorNode.textContent = '—'; visitorNode.title = 'Visitor counter appears after the database is connected.'; });
+      // Visitor counting stays silent: the number is for the owner, not the footer.
+      fetch('/api/visitors', { method:'GET', credentials:'same-origin', cache:'no-store' }).catch(() => {});
     })();
   </script>
 
